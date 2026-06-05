@@ -1,6 +1,6 @@
 ---
 services:
-  code-server:
+  vscode-server:
     image: lscr.io/linuxserver/code-server:latest
     container_name: code-server
     environment:
