@@ -60,6 +60,12 @@ cd code-server
 docker compose up -d
 ```
 
+To pull the latest code server image
+
+```bash
+docker compose pull vscode-server && docker compose up
+```
+
 Then open **http://localhost:8443** (or the port you configured) in your browser.
 
 ### 4. Add more project folders
