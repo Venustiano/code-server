@@ -21,7 +21,7 @@ services:
       # e.g.  ../elasticstacks  →  /workspaces/elasticstacks
       #        ../fotos-ops-api  →  /workspaces/fotos-ops-api
       - ..:/workspaces
-      - ${HOME}/.ssh:/.ssh:ro
+      - ${HOME}/.ssh:/config/.ssh:ro
     ports:
       - ${PORT:-8443}:8443
     restart: unless-stopped
