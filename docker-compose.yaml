@@ -1,7 +1,7 @@
 ---
 services:
   vscode-server:
-    image: lscr.io/linuxserver/code-server:latest
+    image: lscr.io/linuxserver/code-server:4.124.2
     container_name: vscode-server
     environment:
       - PUID=${PUID:-1000}
